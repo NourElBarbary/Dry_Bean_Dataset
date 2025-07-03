@@ -1,2 +1,2 @@
-# Dry_Bean_Dataset
+# Dry_Bean_Classification 
 Adaline vs Perceptron
